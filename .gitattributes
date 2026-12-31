@@ -1,0 +1,3 @@
+# Keep the SDK files byte-identical to the upstream release.
+Kits/** -text
+LICENSE.md -text
